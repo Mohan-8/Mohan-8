@@ -41,15 +41,20 @@ I build **practical AI solutions** — from understanding a problem and preparin
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**Frontend, DevOps & Tools**
+**Frontend & DevOps**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-**Development environments:** VS Code · Jupyter Notebook · Google Colab · Kaggle · Git/GitHub
+**Development Tools & Platforms**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ## 🔬 Featured Project Work
 
@@ -61,7 +66,6 @@ I build **practical AI solutions** — from understanding a problem and preparin
 | **Multi-Document Summarization with Knowledge Graphs** | Extracted document entities and relationships with spaCy/NetworkX and compared T5/BART summarization approaches. |
 | **Blockchain Agricultural Supply-Chain Traceability** | Prototyped smart-contract-based product verification with Solidity, Ganache, Web3.py, Flask, and QR codes on a **local test network**. |
 
-> These highlights include research experiments and prototypes. Reported model scores are from saved evaluations, not production-performance claims. Project repositories or demos can be added here as they become publicly shareable.
 
 ## 🎯 Current Focus
 
